@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virsan | A Journalism Archive of Pakistan</title>
+<meta name="description" content="Virsan: preserving the story of Pakistani journalism, its people, newspapers, unions and history.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1d1b18; --paper:#f7f2e8; --card:#fffdf8; --accent:#8c2f1b; --line:#d9cfbc; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--paper); color:var(--ink); font-family:'Source Sans 3',sans-serif; font-size:18px; line-height:1.7; }
+  html[lang="ur"] body { font-family:'Noto Nastaliq Urdu',serif; line-height:2.3; }
+  header { background:var(--card); border-bottom:3px double var(--ink); }
+  .bar { max-width:1000px; margin:auto; padding:10px 16px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  .logo { font-family:'Playfair Display',serif; font-size:30px; color:var(--accent); text-decoration:none; }
+  nav { display:flex; flex-wrap:wrap; gap:4px 18px; }
+  nav a { color:var(--ink); text-decoration:none; font-size:16px; }
+  nav a:hover { color:var(--accent); }
+  button { font:inherit; font-size:15px; cursor:pointer; background:none; border:1px solid var(--accent); color:var(--accent); border-radius:20px; padding:2px 16px; }
+  .hero { text-align:center; padding:64px 16px 48px; border-bottom:1px solid var(--line); }
+  .hero h1 { font-family:'Playfair Display',serif; font-size:clamp(48px,12vw,88px); line-height:1.2; direction:ltr; }
+  .tagline { font-size:24px; color:var(--accent); margin:8px 0 16px; }
+  .intro { max-width:640px; margin:auto; }
+  main { max-width:1000px; margin:auto; padding:40px 16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+  .card, .about { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--accent); padding:22px; }
+  h2 { font-size:22px; margin-bottom:8px; }
+  .soon { display:inline-block; margin-top:12px; font-size:14px; color:var(--accent); }
+  .about { margin-top:32px; }
+  footer { text-align:center; padding:28px 16px; border-top:3px double var(--ink); font-size:16px; }
+  footer a { color:var(--accent); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="#home">Virsan</a>
+    <nav>
+      <a href="#home" data-en="Home">صفحۂ اول</a>
+      <a href="#journalists" data-en="Journalists">صحافی</a>
+      <a href="#newspapers" data-en="Newspapers">اخبارات</a>
+      <a href="#unions" data-en="Unions">صحافی تنظیمیں</a>
+      <a href="#media" data-en="Media Organizations">میڈیا ادارے</a>
+      <a href="#about" data-en="About">تعارف</a>
+      <a href="#contact" data-en="Contact">رابطہ</a>
+    </nav>
+    <button id="lang" type="button">English</button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <h1>Virsan</h1>
+  <p class="tagline" data-en="A Journalism Archive of Pakistan">پاکستانی صحافت کا دستاویزی ورثہ</p>
+  <p class="intro" data-en="Preserving the story of Pakistani journalism: its people, newspapers, institutions and struggles, for generations to come.">پاکستانی صحافت کی کہانی، اس کے لوگ، اخبارات، ادارے اور جدوجہد، آنے والی نسلوں کے لیے محفوظ۔</p>
+</section>
+
+<main>
+  <div class="grid">
+    <article class="card" id="journalists">
+      <h2 data-en="Journalists">صحافی</h2>
+      <p data-en="Profiles of journalists, past and present.">مرحوم اور موجودہ صحافیوں کا تعارف اور خدمات۔</p>
+      <span class="soon" data-en="Coming soon">جلد آرہا ہے</span>
+    </article>
+    <article class="card" id="newspapers">
+      <h2 data-en="Newspapers">اخبارات</h2>
+      <p data-en="The newspapers that recorded our times.">ہمارے عہد کو قلم بند کرنے والے اخبارات۔</p>
+      <span class="soon" data-en="Coming soon">جلد آرہا ہے</span>
+    </article>
+    <article class="card" id="unions">
+      <h2 data-en="Unions and Press Clubs">صحافی تنظیمیں اور پریس کلب</h2>
+      <p data-en="Unions of journalists, the Federal Union of Journalists and press clubs.">یونین آف جرنلسٹس، فیڈرل یونین آف جرنلسٹس اور پریس کلب۔</p>
+      <span class="soon" data-en="Coming soon">جلد آرہا ہے</span>
+    </article>
+    <article class="card" id="media">
+      <h2 data-en="Media Organizations">میڈیا ادارے</h2>
+      <p data-en="News agencies, broadcasters and other media institutions.">خبر رساں ایجنسیاں، نشریاتی ادارے اور دیگر میڈیا ادارے۔</p>
+      <span class="soon" data-en="Coming soon">جلد آرہا ہے</span>
+    </article>
+  </div>
+
+  <section class="about" id="about">
+    <h2 data-en="About Virsan">Virsan کے بارے میں</h2>
+    <p data-en="Virsan is an archive of the history of journalism in Pakistan.">Virsan پاکستان میں صحافت کی تاریخ کا ایک آرکائیو ہے۔</p>
+  </section>
+</main>
+
+<footer id="contact">
+  <p><span data-en="Contact:">رابطہ:</span> <a href="mailto:panah786@gmail.com">panah786@gmail.com</a></p>
+  <p dir="ltr">© <span id="year">2026</span> Virsan</p>
+</footer>
+
+<script>
+  const btn = document.getElementById('lang');
+  const items = document.querySelectorAll('[data-en]');
+  items.forEach(el => el.dataset.ur = el.textContent);
+
+  function setLang(lang) {
+    items.forEach(el => el.textContent = el.dataset[lang]);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ur' ? 'rtl' : 'ltr';
+    btn.textContent = lang === 'ur' ? 'English' : 'اردو';
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+
+  btn.addEventListener('click', () =>
+    setLang(document.documentElement.lang === 'ur' ? 'en' : 'ur'));
+
+  try { if (localStorage.getItem('lang') === 'en') setLang('en'); } catch (e) {}
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

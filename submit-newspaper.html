@@ -96,6 +96,7 @@
     <p data-en="Share details of a newspaper with the VIRSAN archive. Your information will not be shared without your permission.">VIRSAN آرکائیو کے لیے کسی اخبار کی معلومات بھیجیں۔ آپ کی معلومات آپ کی اجازت کے بغیر شیئر نہیں کی جائیں گی۔</p>
     <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScU___rvgOqwMAy6nimieE0AJbxkHxw_XGFYFz10SQWEvcV8g/viewform" target="_blank" rel="noopener" data-en="Open the form in a new tab">فارم نئی ٹیب میں کھولیں</a></p>
     <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScU___rvgOqwMAy6nimieE0AJbxkHxw_XGFYFz10SQWEvcV8g/viewform?embedded=true" title="VIRSAN Newspaper Form">Loading…</iframe>
+    <p><button type="button" id="back" data-en="Done? Back to the website">فارم جمع ہو گیا؟ ویب سائٹ پر واپس جائیں</button></p>
   </section>
 </main>
 
@@ -136,6 +137,12 @@
   document.addEventListener('click', e => drops.forEach(d => {
     if (!d.contains(e.target) || e.target.closest('a')) d.open = false;
   }));
+</script>
+<script>
+  document.getElementById('back').addEventListener('click', () => {
+    window.close();
+    setTimeout(() => { location.href = 'index.html'; }, 300);
+  });
 </script>
 </body>
 </html>

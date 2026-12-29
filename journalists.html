@@ -74,7 +74,13 @@
           <a href="unions.html#lahore" data-en="Lahore">لاہور</a>
         </div>
       </details>
-      <a href="index.html#pressclubs" data-en="Press Clubs">پریس کلب</a>
+      <details class="drop">
+        <summary><span data-en="Press Clubs">پریس کلب</span></summary>
+        <div class="panel">
+          <a href="pressclubs.html#faisalabad" data-en="Faisalabad Press Club">فیصل آباد پریس کلب</a>
+          <a href="pressclubs.html#lahore" data-en="Lahore Press Club">لاہور پریس کلب</a>
+        </div>
+      </details>
       <a href="index.html#media" data-en="Media Organizations">میڈیا ادارے</a>
       <a href="about.html" data-en="About">تعارف</a>
       <a href="submit.html" data-en="Submit Information">معلومات بھیجیں</a>
@@ -145,18 +151,18 @@
     .catch(() => { count.textContent = 'List could not be loaded.'; });
 </script>
 <script>
-  const drop = document.querySelector('nav .drop');
-  function fit() {
+  const drops = document.querySelectorAll('nav .drop');
+  function fit(drop) {
     const p = drop.querySelector('.panel');
     p.style.marginLeft = '0px';
     const r = p.getBoundingClientRect(), w = document.documentElement.clientWidth;
     if (r.left < 8) p.style.marginLeft = (8 - r.left) + 'px';
     else if (r.right > w - 8) p.style.marginLeft = (w - 8 - r.right) + 'px';
   }
-  drop.addEventListener('toggle', () => { if (drop.open) fit(); });
-  document.addEventListener('click', e => {
-    if (!drop.contains(e.target) || e.target.closest('a')) drop.open = false;
-  });
+  drops.forEach(d => d.addEventListener('toggle', () => { if (d.open) fit(d); }));
+  document.addEventListener('click', e => drops.forEach(d => {
+    if (!d.contains(e.target) || e.target.closest('a')) d.open = false;
+  }));
 </script>
 </body>
 </html>

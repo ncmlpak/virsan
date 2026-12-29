@@ -45,6 +45,10 @@
   .panel { position:absolute; top:100%; left:50%; transform:translateX(-50%); z-index:10; width:250px; background:var(--card); border:1px solid var(--line); border-top:3px solid var(--accent); padding:8px 12px; box-shadow:0 6px 16px rgba(0,0,0,.12); }
   .panel a, .panel summary { display:block; padding:4px 0; }
   .sub { padding-inline-start:12px; }
+  .cta { display:inline-flex; align-items:center; gap:10px; margin-top:28px; padding:10px 36px; border-radius:40px; background:linear-gradient(135deg,#a83a22,#6f2212); color:#fff; text-decoration:none; font-size:19px; font-weight:700; box-shadow:0 8px 20px rgba(140,47,27,.28), inset 0 0 0 1px rgba(255,255,255,.18); outline:1px solid var(--accent); outline-offset:4px; transition:transform .2s, box-shadow .2s; }
+  .cta:hover, .cta:focus-visible { transform:translateY(-2px); box-shadow:0 12px 26px rgba(140,47,27,.38); }
+  .hint { margin-top:14px; font-size:15px; opacity:.75; }
+  @media (prefers-reduced-motion:reduce) { .cta { transition:none; } }
 </style>
 </head>
 <body>
@@ -78,7 +82,6 @@
       </details>
       <a href="#media" data-en="Media Organizations">میڈیا ادارے</a>
       <a href="about.html" data-en="About">تعارف</a>
-      <a href="submit.html" data-en="Submit Information">معلومات بھیجیں</a>
       <a href="#contact" data-en="Contact">رابطہ</a>
     </nav>
     <button id="lang" type="button">English</button>
@@ -89,6 +92,8 @@
   <h1>Virsan</h1>
   <p class="tagline" data-en="A Journalism Archive of Pakistan">پاکستانی صحافت کا دستاویزی ورثہ</p>
   <p class="intro" data-en="Preserving the story of Pakistani journalism: its people, newspapers, institutions and struggles, for generations to come.">پاکستانی صحافت کی کہانی، اس کے لوگ، اخبارات، ادارے اور جدوجہد، آنے والی نسلوں کے لیے محفوظ۔</p>
+  <a class="cta" href="submit.html"><span aria-hidden="true">✎</span><span data-en="Submit Information">معلومات بھیجیں</span></a>
+  <p class="hint" data-en="Help us preserve a name in journalism">کسی صحافتی نام کو محفوظ کرنے میں ہماری مدد کریں</p>
 </section>
 
 <main>
@@ -126,7 +131,6 @@
     <p class="lead" data-en="VIRSAN: Pakistan Journalists Archive">VIRSAN — پاکستان جرنلسٹس آرکائیو</p>
     <p data-en="A unique project to preserve the important names, personalities and heritage of Pakistani journalism.">پاکستان کی صحافت کے اہم ناموں، شخصیات اور صحافتی ورثے کو محفوظ کرنے کے لیے ایک منفرد منصوبہ۔</p>
     <p><a href="about.html" data-en="Read more">مزید پڑھیں</a></p>
-    <p><a class="btn" href="submit.html" data-en="Share Information">معلومات شیئر کریں</a></p>
   </section>
 </main>
 

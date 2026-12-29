@@ -2,751 +2,1351 @@
  {
   "no": 1,
   "name": "Aagha Ali Ashhab",
-  "organization": "Dialy Shelter"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Dialy Shelter",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 2,
   "name": "Aamir Afreedi",
-  "organization": "News Express"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "News Express",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 3,
   "name": "Abdul Haleem Sabir",
-  "organization": "Daily 92 News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily 92 News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 4,
   "name": "Abdul Manan",
-  "organization": "Daily Mera Qalam"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Mera Qalam",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 5,
   "name": "Abdul Rahman",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 6,
   "name": "Abdullah Masood",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 7,
   "name": "Abdur Rehman",
-  "organization": "City 41"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "City 41",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 8,
   "name": "Abid Hussain",
-  "organization": "Daily Ghareeb"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Ghareeb",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 9,
   "name": "Abid Hussain Minhas",
-  "organization": "BOL TV"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "BOL TV",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 10,
   "name": "Afzaal Ahmed Tatla",
-  "organization": "Suno TV"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Suno TV",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 11,
   "name": "Ahmed Hasan Rana",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 12,
   "name": "Ahsan Mubeen",
-  "organization": "92 News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "92 News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 13,
   "name": "Ajmal Malik",
-  "organization": "Express News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Express News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 14,
   "name": "Akram Aziz",
-  "organization": "Daily Khabrain"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Khabrain",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 15,
   "name": "Ali Abbas",
-  "organization": "Daily Khabrain"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Khabrain",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 16,
   "name": "Ali Ashfaq Hashmi",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 17,
   "name": "Ali Raza",
-  "organization": "Daily Mashraq"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Mashraq",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 18,
   "name": "Amir Shah",
-  "organization": "Lahore Rung"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Lahore Rung",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 19,
   "name": "Amjad Ali",
-  "organization": "Daily Dunya"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Dunya",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 20,
   "name": "Aqeel ur Rehman",
-  "organization": "Daily Leader"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Leader",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 21,
   "name": "Arshad Shahid",
-  "organization": "Daily Musawat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Musawat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 22,
   "name": "Asif Ghafar",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 23,
   "name": "Aslam Ayaz",
-  "organization": "Daily Express"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Express",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 24,
   "name": "Asma Ansari",
-  "organization": "Hum News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Hum News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 25,
   "name": "Athar Raof",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 26,
   "name": "Atif Ch",
-  "organization": "Daily Khabrain"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Khabrain",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 27,
   "name": "Aurangzaib Malik",
-  "organization": "GNN TV"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "GNN TV",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 28,
   "name": "Azeem Shahzad",
-  "organization": "Ajj TV"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Ajj TV",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 29,
   "name": "Bilal Mubarik",
-  "organization": "Daily Nia Ujala"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Nia Ujala",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 30,
   "name": "Dilawer Abbas",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 31,
   "name": "Dilshad Khan",
-  "organization": "Daily Ghareeb"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Ghareeb",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 32,
   "name": "Faiz Ahmad Fareedi",
-  "organization": "Daily Aman"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Aman",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 33,
   "name": "Fiaz Hussain",
-  "organization": "Bussines Recorder"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Bussines Recorder",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 34,
   "name": "Ghazanfer Natiq",
-  "organization": "FM 103"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "FM 103",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 35,
   "name": "Ghulam Dastgir",
-  "organization": "Weekly Shumariyat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Weekly Shumariyat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 36,
   "name": "Ghulam Mustafa",
-  "organization": "Daily Report"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Report",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 37,
   "name": "Ghulam Mustafa Pasha",
-  "organization": "Daily Paigham"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Paigham",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 38,
   "name": "Haider Abbas",
-  "organization": "Bussines Recorder"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Bussines Recorder",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 39,
   "name": "Haider Ali",
-  "organization": "Daily Jamhoriat Pasand"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jamhoriat Pasand",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 40,
   "name": "Haji Adnan Aslam",
-  "organization": "Daily Public"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Public",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 41,
   "name": "Hamid Yaseen",
-  "organization": "Daily The Nation"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily The Nation",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 42,
   "name": "Huma Kazmi",
-  "organization": "Daily Express"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Express",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 43,
   "name": "Husnain Nasir",
-  "organization": "Weekly Nida e Millat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Weekly Nida e Millat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 44,
   "name": "Hussain Ahmed",
-  "organization": "Daily Dunya"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Dunya",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 45,
   "name": "Ibrar u Allah Baig",
-  "organization": "Daily Dunya"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Dunya",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 46,
   "name": "Iftakhar Ahmad",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 47,
   "name": "Iftikhar Ahmed",
-  "organization": "The Business"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "The Business",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 48,
   "name": "Imran Ali",
-  "organization": "City 41"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "City 41",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 49,
   "name": "Imran Shaukat",
-  "organization": "Daily 92 News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily 92 News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 50,
   "name": "Intzar Mehdi Nagina",
-  "organization": "Daily 92 News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily 92 News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 51,
   "name": "Irfan Bajwa",
-  "organization": "Daily Tareef"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Tareef",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 52,
   "name": "Irfan Jahangir",
-  "organization": "Daily Shelter"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Shelter",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 53,
   "name": "Irfan Javed",
-  "organization": "Daily Jahan e Pakistan"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jahan e Pakistan",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 54,
   "name": "Irfan Ullah Ch.",
-  "organization": "Geo News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Geo News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 55,
   "name": "Ishrat Noman",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 56,
   "name": "Izhar ul Hasan Naqvi",
-  "organization": "Daily Dunya"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Dunya",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 57,
   "name": "Jahan Aalam Pasha",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 58,
   "name": "Javed Siddiqi",
-  "organization": "Daily Musawat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Musawat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 59,
   "name": "Kashif Naveed",
-  "organization": "Daily Tareef"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Tareef",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 60,
   "name": "Kawash Boby",
-  "organization": "Daily Faisalabad Report"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Faisalabad Report",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 61,
   "name": "Khalid Mehmood",
-  "organization": "Daily Nawai Waqt"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Nawai Waqt",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 62,
   "name": "Khuram Shahzad",
-  "organization": "Samma TV"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Samma TV",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 63,
   "name": "M Anwer Shakil",
-  "organization": "Daily Jinnah"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jinnah",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 64,
   "name": "M Khalid Javed",
-  "organization": "Daily Report"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Report",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 65,
   "name": "M Rizwan Malik",
-  "organization": "Daily Right Line"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Right Line",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 66,
   "name": "M Shafiq Malik",
-  "organization": "ANN"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "ANN",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 67,
   "name": "M Usman Manzoor",
-  "organization": "Seven News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Seven News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 68,
   "name": "M Waseem Nawaz",
-  "organization": "Daily Azad"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Azad",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 69,
   "name": "Mahbob Ahmed",
-  "organization": "Daily Aik"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Aik",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 70,
   "name": "Mansha Javed",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 71,
   "name": "Maqbool Ahmed Lodhi",
-  "organization": "On Line"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "On Line",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 72,
   "name": "Mian Iftakhar Ahmed",
-  "organization": "INP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "INP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 73,
   "name": "Mirza Jabir Baig",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 74,
   "name": "Mirza Javed Iqbal",
-  "organization": "Daily Shelter"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Shelter",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 75,
   "name": "Mirza Muhammad Naeem",
-  "organization": "Daily Taqat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Taqat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 76,
   "name": "Moazam Iqbal Randhawa",
-  "organization": "Daily Mumtaz"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Mumtaz",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 77,
   "name": "Mubasher Husain",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 78,
   "name": "Muhammad Afzaal",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 79,
   "name": "Muhammad Ashraf",
-  "organization": "Daily Jamhoriat Pasand"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jamhoriat Pasand",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 80,
   "name": "Muhammad Asif",
-  "organization": "Daily Naya Ujala"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Naya Ujala",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 81,
   "name": "Muhammad Azam",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 82,
   "name": "Muhammad Bilal",
-  "organization": "Daily Dunya"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Dunya",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 83,
   "name": "Muhammad Danish Sherwani",
-  "organization": "D News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "D News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 84,
   "name": "Muhammad Imran",
-  "organization": "Daily Public"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Public",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 85,
   "name": "Muhammad Iqbal",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 86,
   "name": "Muhammad Ishaq",
-  "organization": "Weekly ShaherYar"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Weekly ShaherYar",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 87,
   "name": "Muhammad Kashif",
-  "organization": "Daily Express"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Express",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 88,
   "name": "Muhammad Naeem Asif",
-  "organization": "Daily Sort e Hall"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Sort e Hall",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 89,
   "name": "Muhammad Noor al Ameen",
-  "organization": "Daily Jihan e Pakistan"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jihan e Pakistan",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 90,
   "name": "Muhammad Shafiq",
-  "organization": "92 News TV"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "92 News TV",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 91,
   "name": "Muhammad Shahzad",
-  "organization": "Daily Nawai Waqt"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Nawai Waqt",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 92,
   "name": "Muhammad Waseem",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 93,
   "name": "Muhmmad Farooq Semmab",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 94,
   "name": "Muzammal Iqbal",
-  "organization": "Daily Pakistan"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Pakistan",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 95,
   "name": "Muzammal Nawaz",
-  "organization": "Daily Aik"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Aik",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 96,
   "name": "Nadeem Javed",
-  "organization": "Daily Nawai Waqt"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Nawai Waqt",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 97,
   "name": "Nadeem Jawdani",
-  "organization": "Daily Saaf Daman"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Saaf Daman",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 98,
   "name": "Nadeem Shahzad",
-  "organization": "News Line"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "News Line",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 99,
   "name": "Naeem Ch",
-  "organization": "Daily Ghareeb"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Ghareeb",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 100,
   "name": "Nasir Mehmood",
-  "organization": "Daily Andhera Ujala"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Andhera Ujala",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 101,
   "name": "Naveed Ahmed",
-  "organization": "Daily Jinnah"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jinnah",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 102,
   "name": "Noman Bhatti",
-  "organization": "92 News TV"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "92 News TV",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 103,
   "name": "Nosheen Nasir",
-  "organization": "Daily Andhera Ujala"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Andhera Ujala",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 104,
   "name": "Qadeer Sikander",
-  "organization": "Daily Jehan e Pakistan"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jehan e Pakistan",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 105,
   "name": "Qais Aalam",
-  "organization": "Daily Jinnah"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jinnah",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 106,
   "name": "Qamar Abbas",
-  "organization": "92 News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "92 News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 107,
   "name": "Qasir Mehmood",
-  "organization": "Weekly Shumariyat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Weekly Shumariyat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 108,
   "name": "Qasir Nadeem",
-  "organization": "Daily 92 News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily 92 News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 109,
   "name": "Rab Nawaz",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 110,
   "name": "Ramzan Nasir",
-  "organization": "Daily Waqif"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Waqif",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 111,
   "name": "Rana Anjum Aala",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 112,
   "name": "Rana Iftakhar Ahmed",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 113,
   "name": "Rana Muhammad Mohsan",
-  "organization": "Daily Aik"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Aik",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 114,
   "name": "Rao Amir Sultan",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 115,
   "name": "Rao Muhammad Naeem",
-  "organization": "Daily Mera Qalam"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Mera Qalam",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 116,
   "name": "Rashid Ali",
-  "organization": "Daily Khabrain"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Khabrain",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 117,
   "name": "Riaz Mughal",
-  "organization": "Daily Fori Action"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Fori Action",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 118,
   "name": "Rizwan Zaidi",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 119,
   "name": "Sabir Sarwar",
-  "organization": "Daily Albian Pakistan"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Albian Pakistan",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 120,
   "name": "Sajid Baig",
-  "organization": "Daily Sort e Hall"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Sort e Hall",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 121,
   "name": "Sajid Malik",
-  "organization": "Aap News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Aap News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 122,
   "name": "Sana Rauf",
-  "organization": "BBC"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "BBC",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 123,
   "name": "Sara Ali",
-  "organization": "Aap News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Aap News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 124,
   "name": "Sarfraz Ahmed",
-  "organization": "Daily Business Report"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Business Report",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 125,
   "name": "Shahbaz Ahmed",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 126,
   "name": "Shahbaz Bhutta",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 127,
   "name": "Shahnaz Mahmood",
-  "organization": "Samma TV"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Samma TV",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 128,
   "name": "Shahzad Hameed",
-  "organization": "Daily Jurrat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jurrat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 129,
   "name": "Shahzad Maqsood Shami",
-  "organization": "Express News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Express News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 130,
   "name": "Shahzad Saleemi",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 131,
   "name": "Shakil Asghar",
-  "organization": "Daily Nia Ujala"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Nia Ujala",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 132,
   "name": "Shams ur Rehman",
-  "organization": "Daily 92 News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily 92 News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 133,
   "name": "Shaukat Sultan Butt",
-  "organization": "Daily Awam"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Awam",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 134,
   "name": "Shiekh Adnan",
-  "organization": "Daily Aflaak"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Aflaak",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 135,
   "name": "Suhail Anwar",
-  "organization": "Daily Nai Fikar"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Nai Fikar",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 136,
   "name": "Tahir Mahmod Khaliq",
-  "organization": "Daily Paigham"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Paigham",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 137,
   "name": "Talat Mahmood",
-  "organization": "Daily Chhapa"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Chhapa",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 138,
   "name": "Tariq Shakil",
-  "organization": "Hum News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Hum News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 139,
   "name": "Tassawer Abbas",
-  "organization": "APP"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "APP",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 140,
   "name": "Tayyab Maqbool",
-  "organization": "Daily Jang"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Jang",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 141,
   "name": "Usman e Ghani",
-  "organization": "Daily Ghareeb"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Ghareeb",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 142,
   "name": "Waqar Ali Tabbasum",
-  "organization": "Daily Harlamha"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Harlamha",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 143,
   "name": "Yasir Rauf",
-  "organization": "Daily Shelter News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Shelter News",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 144,
   "name": "Yosaf Haroon Bukhari",
-  "organization": "Daily Staff"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Staff",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 145,
   "name": "Zafar Saleem",
-  "organization": "Nida-i-Millat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Nida-i-Millat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 146,
   "name": "Zahid Shareef",
-  "organization": "Daily Shelter"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Shelter",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 147,
   "name": "Zarar Ahmed",
-  "organization": "Daily Waqat"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Waqat",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 148,
   "name": "Zeshan Azeem",
-  "organization": "Daily Nawa e Badar"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Nawa e Badar",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 149,
   "name": "Zeshan Shahzad",
-  "organization": "Daily Aman"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily Aman",
+  "designation": "N/A",
+  "introduction": "N/A"
  },
  {
   "no": 150,
   "name": "Zohaib Zulfiqar",
-  "organization": "Daily 92 News"
+  "status": "N/A",
+  "city": "N/A",
+  "organization": "Daily 92 News",
+  "designation": "N/A",
+  "introduction": "N/A"
  }
 ]

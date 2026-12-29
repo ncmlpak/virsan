@@ -1,0 +1,752 @@
+[
+ {
+  "no": 1,
+  "name": "Aagha Ali Ashhab",
+  "organization": "Dialy Shelter"
+ },
+ {
+  "no": 2,
+  "name": "Aamir Afreedi",
+  "organization": "News Express"
+ },
+ {
+  "no": 3,
+  "name": "Abdul Haleem Sabir",
+  "organization": "Daily 92 News"
+ },
+ {
+  "no": 4,
+  "name": "Abdul Manan",
+  "organization": "Daily Mera Qalam"
+ },
+ {
+  "no": 5,
+  "name": "Abdul Rahman",
+  "organization": "APP"
+ },
+ {
+  "no": 6,
+  "name": "Abdullah Masood",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 7,
+  "name": "Abdur Rehman",
+  "organization": "City 41"
+ },
+ {
+  "no": 8,
+  "name": "Abid Hussain",
+  "organization": "Daily Ghareeb"
+ },
+ {
+  "no": 9,
+  "name": "Abid Hussain Minhas",
+  "organization": "BOL TV"
+ },
+ {
+  "no": 10,
+  "name": "Afzaal Ahmed Tatla",
+  "organization": "Suno TV"
+ },
+ {
+  "no": 11,
+  "name": "Ahmed Hasan Rana",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 12,
+  "name": "Ahsan Mubeen",
+  "organization": "92 News"
+ },
+ {
+  "no": 13,
+  "name": "Ajmal Malik",
+  "organization": "Express News"
+ },
+ {
+  "no": 14,
+  "name": "Akram Aziz",
+  "organization": "Daily Khabrain"
+ },
+ {
+  "no": 15,
+  "name": "Ali Abbas",
+  "organization": "Daily Khabrain"
+ },
+ {
+  "no": 16,
+  "name": "Ali Ashfaq Hashmi",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 17,
+  "name": "Ali Raza",
+  "organization": "Daily Mashraq"
+ },
+ {
+  "no": 18,
+  "name": "Amir Shah",
+  "organization": "Lahore Rung"
+ },
+ {
+  "no": 19,
+  "name": "Amjad Ali",
+  "organization": "Daily Dunya"
+ },
+ {
+  "no": 20,
+  "name": "Aqeel ur Rehman",
+  "organization": "Daily Leader"
+ },
+ {
+  "no": 21,
+  "name": "Arshad Shahid",
+  "organization": "Daily Musawat"
+ },
+ {
+  "no": 22,
+  "name": "Asif Ghafar",
+  "organization": "APP"
+ },
+ {
+  "no": 23,
+  "name": "Aslam Ayaz",
+  "organization": "Daily Express"
+ },
+ {
+  "no": 24,
+  "name": "Asma Ansari",
+  "organization": "Hum News"
+ },
+ {
+  "no": 25,
+  "name": "Athar Raof",
+  "organization": "APP"
+ },
+ {
+  "no": 26,
+  "name": "Atif Ch",
+  "organization": "Daily Khabrain"
+ },
+ {
+  "no": 27,
+  "name": "Aurangzaib Malik",
+  "organization": "GNN TV"
+ },
+ {
+  "no": 28,
+  "name": "Azeem Shahzad",
+  "organization": "Ajj TV"
+ },
+ {
+  "no": 29,
+  "name": "Bilal Mubarik",
+  "organization": "Daily Nia Ujala"
+ },
+ {
+  "no": 30,
+  "name": "Dilawer Abbas",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 31,
+  "name": "Dilshad Khan",
+  "organization": "Daily Ghareeb"
+ },
+ {
+  "no": 32,
+  "name": "Faiz Ahmad Fareedi",
+  "organization": "Daily Aman"
+ },
+ {
+  "no": 33,
+  "name": "Fiaz Hussain",
+  "organization": "Bussines Recorder"
+ },
+ {
+  "no": 34,
+  "name": "Ghazanfer Natiq",
+  "organization": "FM 103"
+ },
+ {
+  "no": 35,
+  "name": "Ghulam Dastgir",
+  "organization": "Weekly Shumariyat"
+ },
+ {
+  "no": 36,
+  "name": "Ghulam Mustafa",
+  "organization": "Daily Report"
+ },
+ {
+  "no": 37,
+  "name": "Ghulam Mustafa Pasha",
+  "organization": "Daily Paigham"
+ },
+ {
+  "no": 38,
+  "name": "Haider Abbas",
+  "organization": "Bussines Recorder"
+ },
+ {
+  "no": 39,
+  "name": "Haider Ali",
+  "organization": "Daily Jamhoriat Pasand"
+ },
+ {
+  "no": 40,
+  "name": "Haji Adnan Aslam",
+  "organization": "Daily Public"
+ },
+ {
+  "no": 41,
+  "name": "Hamid Yaseen",
+  "organization": "Daily The Nation"
+ },
+ {
+  "no": 42,
+  "name": "Huma Kazmi",
+  "organization": "Daily Express"
+ },
+ {
+  "no": 43,
+  "name": "Husnain Nasir",
+  "organization": "Weekly Nida e Millat"
+ },
+ {
+  "no": 44,
+  "name": "Hussain Ahmed",
+  "organization": "Daily Dunya"
+ },
+ {
+  "no": 45,
+  "name": "Ibrar u Allah Baig",
+  "organization": "Daily Dunya"
+ },
+ {
+  "no": 46,
+  "name": "Iftakhar Ahmad",
+  "organization": "APP"
+ },
+ {
+  "no": 47,
+  "name": "Iftikhar Ahmed",
+  "organization": "The Business"
+ },
+ {
+  "no": 48,
+  "name": "Imran Ali",
+  "organization": "City 41"
+ },
+ {
+  "no": 49,
+  "name": "Imran Shaukat",
+  "organization": "Daily 92 News"
+ },
+ {
+  "no": 50,
+  "name": "Intzar Mehdi Nagina",
+  "organization": "Daily 92 News"
+ },
+ {
+  "no": 51,
+  "name": "Irfan Bajwa",
+  "organization": "Daily Tareef"
+ },
+ {
+  "no": 52,
+  "name": "Irfan Jahangir",
+  "organization": "Daily Shelter"
+ },
+ {
+  "no": 53,
+  "name": "Irfan Javed",
+  "organization": "Daily Jahan e Pakistan"
+ },
+ {
+  "no": 54,
+  "name": "Irfan Ullah Ch.",
+  "organization": "Geo News"
+ },
+ {
+  "no": 55,
+  "name": "Ishrat Noman",
+  "organization": "APP"
+ },
+ {
+  "no": 56,
+  "name": "Izhar ul Hasan Naqvi",
+  "organization": "Daily Dunya"
+ },
+ {
+  "no": 57,
+  "name": "Jahan Aalam Pasha",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 58,
+  "name": "Javed Siddiqi",
+  "organization": "Daily Musawat"
+ },
+ {
+  "no": 59,
+  "name": "Kashif Naveed",
+  "organization": "Daily Tareef"
+ },
+ {
+  "no": 60,
+  "name": "Kawash Boby",
+  "organization": "Daily Faisalabad Report"
+ },
+ {
+  "no": 61,
+  "name": "Khalid Mehmood",
+  "organization": "Daily Nawai Waqt"
+ },
+ {
+  "no": 62,
+  "name": "Khuram Shahzad",
+  "organization": "Samma TV"
+ },
+ {
+  "no": 63,
+  "name": "M Anwer Shakil",
+  "organization": "Daily Jinnah"
+ },
+ {
+  "no": 64,
+  "name": "M Khalid Javed",
+  "organization": "Daily Report"
+ },
+ {
+  "no": 65,
+  "name": "M Rizwan Malik",
+  "organization": "Daily Right Line"
+ },
+ {
+  "no": 66,
+  "name": "M Shafiq Malik",
+  "organization": "ANN"
+ },
+ {
+  "no": 67,
+  "name": "M Usman Manzoor",
+  "organization": "Seven News"
+ },
+ {
+  "no": 68,
+  "name": "M Waseem Nawaz",
+  "organization": "Daily Azad"
+ },
+ {
+  "no": 69,
+  "name": "Mahbob Ahmed",
+  "organization": "Daily Aik"
+ },
+ {
+  "no": 70,
+  "name": "Mansha Javed",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 71,
+  "name": "Maqbool Ahmed Lodhi",
+  "organization": "On Line"
+ },
+ {
+  "no": 72,
+  "name": "Mian Iftakhar Ahmed",
+  "organization": "INP"
+ },
+ {
+  "no": 73,
+  "name": "Mirza Jabir Baig",
+  "organization": "APP"
+ },
+ {
+  "no": 74,
+  "name": "Mirza Javed Iqbal",
+  "organization": "Daily Shelter"
+ },
+ {
+  "no": 75,
+  "name": "Mirza Muhammad Naeem",
+  "organization": "Daily Taqat"
+ },
+ {
+  "no": 76,
+  "name": "Moazam Iqbal Randhawa",
+  "organization": "Daily Mumtaz"
+ },
+ {
+  "no": 77,
+  "name": "Mubasher Husain",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 78,
+  "name": "Muhammad Afzaal",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 79,
+  "name": "Muhammad Ashraf",
+  "organization": "Daily Jamhoriat Pasand"
+ },
+ {
+  "no": 80,
+  "name": "Muhammad Asif",
+  "organization": "Daily Naya Ujala"
+ },
+ {
+  "no": 81,
+  "name": "Muhammad Azam",
+  "organization": "APP"
+ },
+ {
+  "no": 82,
+  "name": "Muhammad Bilal",
+  "organization": "Daily Dunya"
+ },
+ {
+  "no": 83,
+  "name": "Muhammad Danish Sherwani",
+  "organization": "D News"
+ },
+ {
+  "no": 84,
+  "name": "Muhammad Imran",
+  "organization": "Daily Public"
+ },
+ {
+  "no": 85,
+  "name": "Muhammad Iqbal",
+  "organization": "APP"
+ },
+ {
+  "no": 86,
+  "name": "Muhammad Ishaq",
+  "organization": "Weekly ShaherYar"
+ },
+ {
+  "no": 87,
+  "name": "Muhammad Kashif",
+  "organization": "Daily Express"
+ },
+ {
+  "no": 88,
+  "name": "Muhammad Naeem Asif",
+  "organization": "Daily Sort e Hall"
+ },
+ {
+  "no": 89,
+  "name": "Muhammad Noor al Ameen",
+  "organization": "Daily Jihan e Pakistan"
+ },
+ {
+  "no": 90,
+  "name": "Muhammad Shafiq",
+  "organization": "92 News TV"
+ },
+ {
+  "no": 91,
+  "name": "Muhammad Shahzad",
+  "organization": "Daily Nawai Waqt"
+ },
+ {
+  "no": 92,
+  "name": "Muhammad Waseem",
+  "organization": "APP"
+ },
+ {
+  "no": 93,
+  "name": "Muhmmad Farooq Semmab",
+  "organization": "APP"
+ },
+ {
+  "no": 94,
+  "name": "Muzammal Iqbal",
+  "organization": "Daily Pakistan"
+ },
+ {
+  "no": 95,
+  "name": "Muzammal Nawaz",
+  "organization": "Daily Aik"
+ },
+ {
+  "no": 96,
+  "name": "Nadeem Javed",
+  "organization": "Daily Nawai Waqt"
+ },
+ {
+  "no": 97,
+  "name": "Nadeem Jawdani",
+  "organization": "Daily Saaf Daman"
+ },
+ {
+  "no": 98,
+  "name": "Nadeem Shahzad",
+  "organization": "News Line"
+ },
+ {
+  "no": 99,
+  "name": "Naeem Ch",
+  "organization": "Daily Ghareeb"
+ },
+ {
+  "no": 100,
+  "name": "Nasir Mehmood",
+  "organization": "Daily Andhera Ujala"
+ },
+ {
+  "no": 101,
+  "name": "Naveed Ahmed",
+  "organization": "Daily Jinnah"
+ },
+ {
+  "no": 102,
+  "name": "Noman Bhatti",
+  "organization": "92 News TV"
+ },
+ {
+  "no": 103,
+  "name": "Nosheen Nasir",
+  "organization": "Daily Andhera Ujala"
+ },
+ {
+  "no": 104,
+  "name": "Qadeer Sikander",
+  "organization": "Daily Jehan e Pakistan"
+ },
+ {
+  "no": 105,
+  "name": "Qais Aalam",
+  "organization": "Daily Jinnah"
+ },
+ {
+  "no": 106,
+  "name": "Qamar Abbas",
+  "organization": "92 News"
+ },
+ {
+  "no": 107,
+  "name": "Qasir Mehmood",
+  "organization": "Weekly Shumariyat"
+ },
+ {
+  "no": 108,
+  "name": "Qasir Nadeem",
+  "organization": "Daily 92 News"
+ },
+ {
+  "no": 109,
+  "name": "Rab Nawaz",
+  "organization": "APP"
+ },
+ {
+  "no": 110,
+  "name": "Ramzan Nasir",
+  "organization": "Daily Waqif"
+ },
+ {
+  "no": 111,
+  "name": "Rana Anjum Aala",
+  "organization": "APP"
+ },
+ {
+  "no": 112,
+  "name": "Rana Iftakhar Ahmed",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 113,
+  "name": "Rana Muhammad Mohsan",
+  "organization": "Daily Aik"
+ },
+ {
+  "no": 114,
+  "name": "Rao Amir Sultan",
+  "organization": "APP"
+ },
+ {
+  "no": 115,
+  "name": "Rao Muhammad Naeem",
+  "organization": "Daily Mera Qalam"
+ },
+ {
+  "no": 116,
+  "name": "Rashid Ali",
+  "organization": "Daily Khabrain"
+ },
+ {
+  "no": 117,
+  "name": "Riaz Mughal",
+  "organization": "Daily Fori Action"
+ },
+ {
+  "no": 118,
+  "name": "Rizwan Zaidi",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 119,
+  "name": "Sabir Sarwar",
+  "organization": "Daily Albian Pakistan"
+ },
+ {
+  "no": 120,
+  "name": "Sajid Baig",
+  "organization": "Daily Sort e Hall"
+ },
+ {
+  "no": 121,
+  "name": "Sajid Malik",
+  "organization": "Aap News"
+ },
+ {
+  "no": 122,
+  "name": "Sana Rauf",
+  "organization": "BBC"
+ },
+ {
+  "no": 123,
+  "name": "Sara Ali",
+  "organization": "Aap News"
+ },
+ {
+  "no": 124,
+  "name": "Sarfraz Ahmed",
+  "organization": "Daily Business Report"
+ },
+ {
+  "no": 125,
+  "name": "Shahbaz Ahmed",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 126,
+  "name": "Shahbaz Bhutta",
+  "organization": "APP"
+ },
+ {
+  "no": 127,
+  "name": "Shahnaz Mahmood",
+  "organization": "Samma TV"
+ },
+ {
+  "no": 128,
+  "name": "Shahzad Hameed",
+  "organization": "Daily Jurrat"
+ },
+ {
+  "no": 129,
+  "name": "Shahzad Maqsood Shami",
+  "organization": "Express News"
+ },
+ {
+  "no": 130,
+  "name": "Shahzad Saleemi",
+  "organization": "APP"
+ },
+ {
+  "no": 131,
+  "name": "Shakil Asghar",
+  "organization": "Daily Nia Ujala"
+ },
+ {
+  "no": 132,
+  "name": "Shams ur Rehman",
+  "organization": "Daily 92 News"
+ },
+ {
+  "no": 133,
+  "name": "Shaukat Sultan Butt",
+  "organization": "Daily Awam"
+ },
+ {
+  "no": 134,
+  "name": "Shiekh Adnan",
+  "organization": "Daily Aflaak"
+ },
+ {
+  "no": 135,
+  "name": "Suhail Anwar",
+  "organization": "Daily Nai Fikar"
+ },
+ {
+  "no": 136,
+  "name": "Tahir Mahmod Khaliq",
+  "organization": "Daily Paigham"
+ },
+ {
+  "no": 137,
+  "name": "Talat Mahmood",
+  "organization": "Daily Chhapa"
+ },
+ {
+  "no": 138,
+  "name": "Tariq Shakil",
+  "organization": "Hum News"
+ },
+ {
+  "no": 139,
+  "name": "Tassawer Abbas",
+  "organization": "APP"
+ },
+ {
+  "no": 140,
+  "name": "Tayyab Maqbool",
+  "organization": "Daily Jang"
+ },
+ {
+  "no": 141,
+  "name": "Usman e Ghani",
+  "organization": "Daily Ghareeb"
+ },
+ {
+  "no": 142,
+  "name": "Waqar Ali Tabbasum",
+  "organization": "Daily Harlamha"
+ },
+ {
+  "no": 143,
+  "name": "Yasir Rauf",
+  "organization": "Daily Shelter News"
+ },
+ {
+  "no": 144,
+  "name": "Yosaf Haroon Bukhari",
+  "organization": "Daily Staff"
+ },
+ {
+  "no": 145,
+  "name": "Zafar Saleem",
+  "organization": "Nida-i-Millat"
+ },
+ {
+  "no": 146,
+  "name": "Zahid Shareef",
+  "organization": "Daily Shelter"
+ },
+ {
+  "no": 147,
+  "name": "Zarar Ahmed",
+  "organization": "Daily Waqat"
+ },
+ {
+  "no": 148,
+  "name": "Zeshan Azeem",
+  "organization": "Daily Nawa e Badar"
+ },
+ {
+  "no": 149,
+  "name": "Zeshan Shahzad",
+  "organization": "Daily Aman"
+ },
+ {
+  "no": 150,
+  "name": "Zohaib Zulfiqar",
+  "organization": "Daily 92 News"
+ }
+]

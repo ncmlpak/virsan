@@ -92,7 +92,7 @@
         <summary><span data-en="Press Clubs">پریس کلب</span></summary>
         <div class="panel">
           <a href="pressclubs.html#faisalabad" data-en="Faisalabad Press Club">فیصل آباد پریس کلب</a>
-          <a href="pressclubs.html#lahore" data-en="Lahore Press Club">لاہور پریس کلب</a>
+          <a href="lahore-press-club.html" data-en="Lahore Press Club">لاہور پریس کلب</a>
         </div>
       </details>
       <a href="columnists.html" data-en="Columnists">کالم نگار</a>
@@ -107,7 +107,7 @@
   <section class="about">
     <h2 data-en="Journalists">صحافی</h2>
     <h3 id="faisalabad" data-en="Faisalabad">فیصل آباد</h3>
-    <p data-en="Source: Faisalabad Union of Journalists (Barna) voter list.">ماخذ: فیصل آباد یونین آف جرنلسٹس (برنا) ووٹر لسٹ۔</p>
+    <p data-en="Sources: Faisalabad Union of Journalists (Barna) voter list and verified submissions.">ماخذ: فیصل آباد یونین آف جرنلسٹس (برنا) ووٹر لسٹ اور تصدیق شدہ معلومات۔</p>
     <input id="q" type="search" placeholder="Search name or organization | نام یا ادارہ تلاش کریں" aria-label="Search">
     <p id="count" dir="ltr"></p>
     <div class="scroll" dir="ltr">
@@ -161,8 +161,46 @@
     count.textContent = found.length + ' / ' + list.length;
   }
   q.addEventListener('input', show);
-  fetch('journalists.json')
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  // Public Google Sheet; journalists.json is the backup if the sheet cannot be read
+  const SHEET = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRb1fPbzXJ1LJeSJ7KehX428B2X9OyHWdBNSMDvkDo1GWL4Ph0QAQ5AQN-qRsrjDtjee9WDJ0VC_sF8/pub?output=csv';
+  function parseCSV(text) {
+    const out = [[]];
+    let cell = '', quoted = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (quoted) {
+        if (c !== '"') cell += c;
+        else if (text[i + 1] === '"') { cell += '"'; i++; }
+        else quoted = false;
+      }
+      else if (c === '"') quoted = true;
+      else if (c === ',') { out[out.length - 1].push(cell); cell = ''; }
+      else if (c === '\n') { out[out.length - 1].push(cell); cell = ''; out.push([]); }
+      else if (c !== '\r') cell += c;
+    }
+    out[out.length - 1].push(cell);
+    return out;
+  }
+  function get(url) {
+    return fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r; });
+  }
+  function fromSheet() {
+    return get(SHEET).then(r => r.text()).then(text => {
+      const [head, ...body] = parseCSV(text.replace(/^\uFEFF/, ''));
+      const keys = head.map(k => k.trim().toLowerCase());
+      if (!keys.includes('name')) throw new Error('bad sheet');
+      const data = body
+        .map(row => Object.fromEntries(keys.map((k, i) => [k, (row[i] || '').trim()])))
+        .filter(j => j.name);
+      data.forEach((j, i) => {
+        ['status', 'city', 'organization', 'designation', 'introduction'].forEach(k => { j[k] = j[k] || 'N/A'; });
+        j.no = j.no || i + 1;
+      });
+      return data;
+    });
+  }
+  fromSheet()
+    .catch(() => get('journalists.json').then(r => r.json()))
     .then(d => { list = d; show(); if (location.hash) document.querySelector(location.hash)?.scrollIntoView(); })
     .catch(() => { count.textContent = 'List could not be loaded.'; });
 </script>

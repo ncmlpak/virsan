@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lahore Press Club | Virsan</title>
+<link rel="icon" type="image/svg+xml" href="virsan-icon.svg">
+<meta name="description" content="Virsan: preserving the story of Pakistani journalism, its people, newspapers, unions and history.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1d1b18; --paper:#f7f2e8; --card:#fffdf8; --accent:#8c2f1b; --line:#d9cfbc; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--paper); color:var(--ink); font-family:'Source Sans 3',sans-serif; font-size:18px; line-height:1.7; }
+  html[lang="ur"] body { font-family:'Noto Nastaliq Urdu',serif; line-height:2.3; }
+  header { background:var(--card); border-bottom:3px double var(--ink); }
+  .bar { max-width:1000px; margin:auto; padding:10px 16px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  .logo { font-family:'Playfair Display',serif; font-size:30px; color:var(--accent); text-decoration:none; }
+  nav { display:flex; flex-wrap:wrap; gap:4px 18px; }
+  nav a { color:var(--ink); text-decoration:none; font-size:16px; }
+  nav a:hover { color:var(--accent); }
+  button { font:inherit; font-size:15px; cursor:pointer; background:none; border:1px solid var(--accent); color:var(--accent); border-radius:20px; padding:2px 16px; }
+  .hero { text-align:center; padding:64px 16px 48px; border-bottom:1px solid var(--line); }
+  .hero h1 { font-family:'Playfair Display',serif; font-size:clamp(48px,12vw,88px); line-height:1.2; direction:ltr; }
+  .tagline { font-size:24px; color:var(--accent); margin:8px 0 16px; }
+  .intro { max-width:640px; margin:auto; }
+  main { max-width:1000px; margin:auto; padding:40px 16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+  .card, .about { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--accent); padding:22px; }
+  h2 { font-size:22px; margin-bottom:8px; }
+  .soon { display:inline-block; margin-top:12px; font-size:14px; color:var(--accent); }
+  .about { margin-top:0; }
+  .about h3 { font-size:19px; color:var(--accent); margin:20px 0 4px; }
+  .about ul { padding-inline-start:24px; }
+  .about a { color:var(--accent); }
+  .lead { font-weight:700; margin:8px 0; }
+  footer { text-align:center; padding:28px 16px; border-top:3px double var(--ink); font-size:16px; }
+  footer a { color:var(--accent); }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; border-radius:24px; padding:6px 24px; margin-top:8px; }
+  .about a.btn { color:#fff; }
+  iframe { width:100%; height:1400px; border:0; background:#fff; margin-top:16px; }
+  nav .drop { position:relative; font-size:16px; }
+  nav summary { cursor:pointer; list-style:none; }
+  nav summary::-webkit-details-marker { display:none; }
+  nav summary::after { content:" \25BE"; }
+  .panel { position:absolute; top:100%; left:50%; transform:translateX(-50%); z-index:10; width:250px; background:var(--card); border:1px solid var(--line); border-top:3px solid var(--accent); padding:8px 12px; box-shadow:0 6px 16px rgba(0,0,0,.12); }
+  .panel a, .panel summary { display:block; padding:4px 0; }
+  .sub { padding-inline-start:12px; }
+  .logo { display:inline-flex; align-items:center; gap:10px; direction:ltr; }
+  .scroll { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:start; padding:4px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--accent); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html#home"><img src="virsan-icon.svg" alt="" width="44" height="44">Virsan</a>
+    <nav>
+      <a href="index.html#home" data-en="Home">صفحۂ اول</a>
+      <details class="drop">
+        <summary><span data-en="Journalists">صحافی</span></summary>
+        <div class="panel">
+          <a href="journalists.html#faisalabad" data-en="Faisalabad">فیصل آباد</a>
+          <a href="journalists.html#lahore" data-en="Lahore">لاہور</a>
+        </div>
+      </details>
+      <details class="drop">
+        <summary><span data-en="Newspapers">اخبارات</span></summary>
+        <div class="panel">
+          <a href="newspapers.html#national" data-en="National Newspapers">قومی اخبارات</a>
+          <a href="newspapers.html#regional" data-en="Regional Newspapers">علاقائی اخبارات</a>
+        </div>
+      </details>
+      <details class="drop">
+        <summary><span data-en="Unions">صحافی تنظیمیں</span></summary>
+        <div class="panel">
+          <details>
+            <summary><span data-en="Faisalabad">فیصل آباد</span></summary>
+            <div class="sub">
+              <a href="unions.html#fsd-barna" data-en="Faisalabad Union of Journalists (Barna)">فیصل آباد یونین آف جرنلسٹس (برنا)</a>
+              <a href="unions.html#fsd-dastoor" data-en="Faisalabad Union of Journalists (Dastoor)">فیصل آباد یونین آف جرنلسٹس (دستور)</a>
+            </div>
+          </details>
+          <a href="unions.html#lahore" data-en="Lahore">لاہور</a>
+        </div>
+      </details>
+      <details class="drop">
+        <summary><span data-en="Press Clubs">پریس کلب</span></summary>
+        <div class="panel">
+          <a href="pressclubs.html#faisalabad" data-en="Faisalabad Press Club">فیصل آباد پریس کلب</a>
+          <a href="lahore-press-club.html" data-en="Lahore Press Club">لاہور پریس کلب</a>
+        </div>
+      </details>
+      <a href="columnists.html" data-en="Columnists">کالم نگار</a>
+      <a href="about.html" data-en="About">تعارف</a>
+      <a href="#contact" data-en="Contact">رابطہ</a>
+    </nav>
+    <button id="lang" type="button">English</button>
+  </div>
+</header>
+
+<main>
+  <section class="about">
+    <h2 data-en="Lahore Press Club">لاہور پریس کلب</h2>
+    <p data-en="A leading centre for journalists, located at Shimla Pahari, Davis Road, Lahore.">صحافیوں کا اہم مرکز، جو شملہ پہاڑی، ڈیوس روڈ، لاہور پر واقع ہے۔</p>
+    <h3 data-en="History">تاریخ</h3>
+    <ul>
+      <li data-en="According to one directory, the club dates back to the time of Partition (1947). The exact founding date is still to be confirmed.">ایک ڈائریکٹری کے مطابق کلب کا سلسلہ تقسیمِ ہند (1947) کے دور تک جاتا ہے۔ قیام کی مستند تاریخ کی تصدیق باقی ہے۔</li>
+      <li data-en="The present building was established in 1992.">موجودہ عمارت 1992 میں قائم ہوئی۔</li>
+      <li data-en="The land at Shimla Pahari was allotted by former Punjab Chief Minister Ghulam Haider Wyne, persuaded by veteran journalist Raja Aurangzeb.">شملہ پہاڑی کی زمین سابق وزیراعلیٰ پنجاب غلام حیدر وائیں نے الاٹ کی، جس کے لیے سینئر صحافی راجہ اورنگزیب نے انہیں قائل کیا۔</li>
+      <li data-en="According to Wikipedia, it has about 3,250 members, the largest of any press club in the country.">ویکیپیڈیا کے مطابق ارکان کی تعداد تقریباً 3,250 ہے، جو ملک کے کسی بھی پریس کلب سے زیادہ ہے۔</li>
+    </ul>
+    <h3 data-en="Founder and First Office Bearers">بانی اور ابتدائی عہدیدار</h3>
+    <p data-en="Verified information is not yet available. If you have a record or reference, please send it to us.">مستند معلومات ابھی دستیاب نہیں۔ اگر آپ کے پاس ریکارڈ یا حوالہ ہو تو ہمیں بھیجیں۔</p>
+    <h3 data-en="Some Former Office Bearers">چند سابق عہدیدار</h3>
+    <ul>
+      <li data-en="Saeed Asi: former President and former Secretary">سعید آسی: سابق صدر اور سابق سیکرٹری</li>
+      <li data-en="Azam Chaudhry: President after the 2022 elections">اعظم چوہدری: 2022 کے انتخابات کے بعد صدر</li>
+    </ul>
+    <h3 data-en="Current Office Bearers (elected January 2026)">موجودہ عہدیدار (انتخابات جنوری 2026)</h3>
+    <div class="scroll"><table>
+      <tbody>
+        <tr><th data-en="President">صدر</th><td data-en="Arshad Ansari">ارشد انصاری</td></tr>
+        <tr><th data-en="Senior Vice President">سینئر نائب صدر</th><td data-en="Salman Qureshi">سلمان قریشی</td></tr>
+        <tr><th data-en="Vice President">نائب صدر</th><td data-en="Nasira Ateeq">ناصرہ عتیق</td></tr>
+        <tr><th data-en="Vice President (Women)">نائب صدر (خواتین)</th><td data-en="Madiha Almas">مدیحہ الماس</td></tr>
+        <tr><th data-en="General Secretary">جنرل سیکرٹری</th><td data-en="Afzal Talib">افضال طالب</td></tr>
+        <tr><th data-en="Joint Secretary">جوائنٹ سیکرٹری</th><td data-en="Imran Sheikh">عمران شیخ</td></tr>
+        <tr><th data-en="Treasurer">خزانچی</th><td data-en="Salik Nawaz">سالک نواز</td></tr>
+      </tbody>
+    </table></div>
+    <h3 data-en="Governing Body">گورننگ باڈی</h3>
+    <ul>
+      <li data-en="Syed Sajjad Kazmi">سید سجاد کاظمی</li>
+      <li data-en="Khawaja Sarmad Farrukh">خواجہ سرمد فرخ</li>
+      <li data-en="Ulfat Hussain Mughal">الفت حسین مغل</li>
+      <li data-en="Asad Mahmood Guddu">اسد محمود گڈو</li>
+      <li data-en="M. Ahmad Raza">ایم احمد رضا</li>
+      <li data-en="Kamran Khan">کامران خان</li>
+      <li data-en="Raja Azmat">راجہ عظمت</li>
+      <li data-en="Zaheer Sheikh">ظہیر شیخ</li>
+      <li data-en="Syed Badar Saeed">سید بدر سعید</li>
+      <li data-en="Asher John (minority seat)">آشر جان (اقلیتی نشست)</li>
+    </ul>
+    <h3 data-en="Membership List">ممبر شپ لسٹ</h3>
+    <p data-en="Coming Soon">جلد آرہی ہے (Coming Soon)</p>
+    <h3 data-en="Sources">حوالہ جات</h3>
+    <ul dir="ltr">
+      <li><a href="https://en.wikipedia.org/wiki/Lahore_Press_Club">Wikipedia</a></li>
+      <li><a href="https://intermedia.org.pk/directory/im_lhrpc.php">Intermedia directory (2006)</a></li>
+      <li><a href="https://dailypakistan.com.pk/26-Jan-2026/1905421">Daily Pakistan: 2026 election results</a></li>
+      <li><a href="https://barjastatv.com/%D9%85%DB%8C%DA%BA-%D9%84%D8%A7%DB%81%D9%88%D8%B1-%D9%BE%D8%B1%DB%8C%D8%B3-%DA%A9%D9%84%D8%A8-%DA%A9%D9%88-%D8%B5%D8%AD%D8%A7%D9%81%DB%8C-%D8%A8%D8%B1%D8%A7%D8%AF%D8%B1%DB%8C-%DA%A9%DB%92-%D8%A7%DB%8C/">Barjasta: interview with Saeed Asi</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer id="contact">
+  <p><span data-en="Contact:">رابطہ:</span> <a href="mailto:panah786@gmail.com">panah786@gmail.com</a></p>
+  <p dir="ltr">© <span id="year">2026</span> Virsan</p>
+</footer>
+
+<script>
+  const btn = document.getElementById('lang');
+  const items = document.querySelectorAll('[data-en]');
+  items.forEach(el => el.dataset.ur = el.textContent);
+
+  function setLang(lang) {
+    items.forEach(el => el.textContent = el.dataset[lang]);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ur' ? 'rtl' : 'ltr';
+    btn.textContent = lang === 'ur' ? 'English' : 'اردو';
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+
+  btn.addEventListener('click', () =>
+    setLang(document.documentElement.lang === 'ur' ? 'en' : 'ur'));
+
+  try { if (localStorage.getItem('lang') === 'en') setLang('en'); } catch (e) {}
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<script>
+  const drops = document.querySelectorAll('nav .drop');
+  function fit(drop) {
+    const p = drop.querySelector('.panel');
+    p.style.marginLeft = '0px';
+    const r = p.getBoundingClientRect(), w = document.documentElement.clientWidth;
+    if (r.left < 8) p.style.marginLeft = (8 - r.left) + 'px';
+    else if (r.right > w - 8) p.style.marginLeft = (w - 8 - r.right) + 'px';
+  }
+  drops.forEach(d => d.addEventListener('toggle', () => { if (d.open) fit(d); }));
+  document.addEventListener('click', e => drops.forEach(d => {
+    if (!d.contains(e.target) || e.target.closest('a')) d.open = false;
+  }));
+</script>
+</body>
+</html>

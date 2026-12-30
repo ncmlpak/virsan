@@ -1,0 +1,56 @@
+/* Larger, clearer text and controls on every screen */
+:root { --ink:#141210; }
+html { -webkit-text-size-adjust:100%; }
+html.big { font-size:19px; }
+body { font-size:1.25rem; overflow-wrap:break-word; }
+nav a, nav .drop, .panel a, .panel summary { font-size:1.125rem; }
+.soon, .hint { font-size:1.05rem; opacity:1; }
+.soon { font-weight:600; padding:6px 0; }
+footer, table, button, #q { font-size:1.0625rem; }
+.about h3 { font-size:1.35rem; }
+button, .btn { min-height:48px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+.tools { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.tools button { min-width:56px; }
+#menuBtn { display:none; }
+
+@media (max-width:720px) {
+  .bar { padding:10px 16px; }
+  .logo { font-size:28px; }
+  #menuBtn { display:inline-block; background:var(--accent); color:#fff; }
+  nav { display:none; order:3; width:100%; flex-direction:column; gap:0; }
+  nav.open { display:flex; }
+  nav > a, nav .drop > summary { display:flex; align-items:center; min-height:52px; border-top:1px solid var(--line); }
+  nav > a, nav .drop { font-size:1.2rem; }
+  nav summary::after { margin-inline-start:auto; }
+  .panel { position:static; transform:none; width:auto; box-shadow:none; margin:0 0 8px !important; }
+  .panel a, .panel summary { min-height:48px; display:flex; align-items:center; }
+  .panel details > summary { justify-content:space-between; }
+  .hero { padding:36px 16px 32px; }
+  .tagline { font-size:1.4rem; }
+  main { padding:20px 12px; }
+  .card, .about { padding:18px 14px; }
+  .grid { grid-template-columns:1fr; }
+  .card a.soon { display:flex; align-items:center; justify-content:center; min-height:52px; margin-top:10px; border:2px solid var(--accent); border-radius:30px; text-decoration:none; }
+  .card a.soon + br { display:none; }
+  .cta, .about .btn { display:flex; justify-content:center; align-items:center; min-height:56px; margin-inline:4px; }
+  .about ul { padding-inline-start:20px; }
+  #q { min-height:52px; }
+  footer a { display:inline-block; min-height:44px; padding:4px 0; }
+
+  /* journalist list: one card per person instead of a wide table */
+  #rows, #rows tr, #rows td { display:block; }
+  .scroll table { min-width:0; }
+  .scroll thead { display:none; }
+  #rows tr { border:1px solid var(--line); border-inline-start:4px solid var(--accent); background:var(--card); margin-bottom:12px; padding:8px 12px; }
+  #rows td { border:0; padding:2px 0; }
+  #rows td:nth-child(1) { font-size:.9rem; }
+  #rows td:nth-child(2) { font-size:1.25rem; font-weight:700; }
+  #rows td:nth-child(3)::before { content:"Status: "; font-weight:600; }
+  #rows td:nth-child(4)::before { content:"City: "; font-weight:600; }
+  #rows td:nth-child(5)::before { content:"Organization: "; font-weight:600; }
+  #rows td:nth-child(6)::before { content:"Designation: "; font-weight:600; }
+  #rows td:nth-child(7)::before { content:"Introduction: "; font-weight:600; }
+  #rows td.na { display:none; }
+}
+#sizeBtn { direction:ltr; }

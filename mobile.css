@@ -1,7 +1,6 @@
 /* Larger, clearer text and controls on every screen */
 :root { --ink:#141210; }
 html { -webkit-text-size-adjust:100%; }
-html.big { font-size:19px; }
 body { font-size:1.25rem; overflow-wrap:break-word; }
 nav a, nav .drop, .panel a, .panel summary { font-size:1.125rem; }
 .soon, .hint { font-size:1.05rem; opacity:1; }
@@ -11,7 +10,7 @@ footer, table, button, #q { font-size:1.0625rem; }
 button, .btn { min-height:48px; }
 a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
 .tools { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
-.tools button { min-width:56px; }
+.tools button { min-width:48px; }
 #menuBtn { display:none; }
 
 /* header on one line */
@@ -82,4 +81,3 @@ nav { order:1; }
   #rows td:nth-child(7)::before { content:"Introduction: "; font-weight:600; }
   #rows td.na { display:none; }
 }
-#sizeBtn { direction:ltr; }

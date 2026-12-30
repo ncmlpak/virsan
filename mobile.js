@@ -10,7 +10,9 @@
   const root = document.documentElement;
   function labels() {
     const ur = root.lang === 'ur';
-    menu.textContent = nav.classList.contains('open') ? (ur ? '✕ بند' : '✕ Close') : (ur ? '☰ مینیو' : '☰ Menu');
+    const open = nav.classList.contains('open');
+    menu.textContent = open ? '✕' : '☰';
+    menu.setAttribute('aria-label', open ? (ur ? 'مینیو بند کریں' : 'Close menu') : (ur ? 'مینیو' : 'Menu'));
     const big = root.classList.contains('big');
     size.textContent = big ? 'A−' : 'A+';
     size.setAttribute('aria-label', big ? 'Smaller text' : 'Larger text');

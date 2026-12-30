@@ -14,9 +14,19 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .tools button { min-width:56px; }
 #menuBtn { display:none; }
 
-@media (max-width:720px) {
-  .bar { padding:10px 16px; }
-  .logo { font-size:28px; }
+/* header on one line */
+.bar { max-width:1240px; flex-wrap:nowrap; gap:16px; }
+nav { flex-wrap:nowrap; gap:0 18px; white-space:nowrap; }
+nav a, nav .drop { font-size:1rem; }
+.panel a, .panel summary { white-space:normal; }
+.tools { flex-wrap:nowrap; order:2; }
+nav { order:1; }
+.tools button { min-height:44px; padding:2px 14px; white-space:nowrap; }
+.logo { white-space:nowrap; }
+
+/* menu button on phones and tablets */
+@media (max-width:1100px) {
+  .bar { padding:8px 12px; flex-wrap:wrap; }
   #menuBtn { display:inline-block; background:var(--accent); color:#fff; }
   nav { display:none; order:3; width:100%; flex-direction:column; gap:0; }
   nav.open { display:flex; }
@@ -26,6 +36,25 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .panel { position:static; transform:none; width:auto; box-shadow:none; margin:0 0 8px !important; }
   .panel a, .panel summary { min-height:48px; display:flex; align-items:center; }
   .panel details > summary { justify-content:space-between; }
+}
+
+/* small phones */
+@media (max-width:480px) {
+  .bar { gap:8px; padding:8px; }
+  .logo { font-size:22px; gap:6px; }
+  .logo img { width:34px; height:34px; }
+  .tools { gap:6px; }
+  .tools button { min-width:44px; padding:2px 9px; font-size:.9rem; }
+  #menuBtn { font-size:1rem; }
+}
+@media (max-width:359px) {
+  .logo { font-size:19px; }
+  .logo img { width:28px; height:28px; }
+  .tools { gap:4px; }
+  .tools button { min-width:40px; padding:2px 6px; }
+}
+
+@media (max-width:720px) {
   .hero { padding:36px 16px 32px; }
   .tagline { font-size:1.4rem; }
   main { padding:20px 12px; }
